@@ -22,8 +22,9 @@ version = "1.0"
 features = ["derive"]
 
 [dependencies.lightningcss]
-# the alpha version matches newer versions as well if not pinned
-version = "=1.0.0-alpha.72"
+# latest releases are not published on crates.io so we use git instead for now
+git = "https://github.com/parcel-bundler/lightningcss.git"
+tag = "v1.33.0"
 default-features = false
 features = ["visitor", "browserslist"]
 
